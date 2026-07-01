@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(144, 238, 144);
+    text-align: center;
+}
+
+
+
+h1{
+    background-color: black;
+    color: white;
+    width: 250px;
+    margin: 20px;
+    text-align: center;
+    padding: 10px;
+}
+
+
+.asosiy{
+    width: 500px;
+    height: 1200px;
+    background-color: black;
+    padding: 20px;
+    margin: 30px auto;
+    border: 5px solid orange;
+    text-align: center;
+}
+
+{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    margin: 10px auto;
+}
+
+.yellow{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    margin: 10px auto;
+}
+
+.green{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    border-radius: 50%;
+    margin: 10px auto;
+}
